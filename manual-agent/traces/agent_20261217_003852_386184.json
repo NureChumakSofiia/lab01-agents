@@ -1,0 +1,43 @@
+{
+  "mode": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "goal": "Опиши категорію Spoofing та вкажи, яку властивість безпеки вона порушує.",
+  "steps": 3,
+  "llm_calls": 3,
+  "tool_calls": 2,
+  "stop_reason": "finish",
+  "final_answer": "Категорія Spoofing (підміна) означає видавання себе за іншого користувача або систему, що порушує властивість автентифікації (Authentication).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_stride_category",
+      "arguments": {
+        "category": "Spoofing"
+      },
+      "decision_summary": "I need to get the official description of the Spoofing category to answer the user request.",
+      "observation": "spoofing: Видавання себе за іншого користувача або систему.",
+      "seconds": 1.85
+    },
+    {
+      "step": 2,
+      "action": "get_violated_property",
+      "arguments": {
+        "category": "Spoofing"
+      },
+      "decision_summary": "I need to determine the security property violated by the Spoofing category to provide a complete answer.",
+      "observation": "spoofing: Автентифікація (Authentication)",
+      "seconds": 1.81
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Категорія Spoofing (підміна) означає видавання себе за іншого користувача або систему, що порушує властивість автентифікації (Authentication)."
+      },
+      "decision_summary": "Інформація про категорію та порушену властивість отримана, тому я завершую завдання.",
+      "observation": null,
+      "seconds": 1.14
+    }
+  ],
+  "seconds": 4.81
+}

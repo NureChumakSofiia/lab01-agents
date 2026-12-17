@@ -1,0 +1,23 @@
+{
+  "mode": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "goal": "Що таке модель STRIDE?",
+  "steps": 1,
+  "llm_calls": 1,
+  "tool_calls": 0,
+  "stop_reason": "finish",
+  "final_answer": "STRIDE — це модель загроз, розроблена компанією Microsoft, яка використовується для класифікації комп'ютерних загроз безпеці. Абревіатура розшифровується як: Spoofing (спуфінг), Tampering (підробка даних), Repudiation (відмова від авторства), Information Disclosure (розкриття інформації), Denial of Service (відмова в обслуговуванні) та Elevation of Privilege (підвищення привілеїв).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "finish",
+      "arguments": {
+        "answer": "STRIDE — це модель загроз, розроблена компанією Microsoft, яка використовується для класифікації комп'ютерних загроз безпеці. Абревіатура розшифровується як: Spoofing (спуфінг), Tampering (підробка даних), Repudiation (відмова від авторства), Information Disclosure (розкриття інформації), Denial of Service (відмова в обслуговуванні) та Elevation of Privilege (підвищення привілеїв)."
+      },
+      "decision_summary": "Надано загальне визначення моделі STRIDE, оскільки було поставлено загальне питання.",
+      "observation": null,
+      "seconds": 4.53
+    }
+  ],
+  "seconds": 4.53
+}

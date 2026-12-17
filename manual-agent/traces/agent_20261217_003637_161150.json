@@ -1,0 +1,43 @@
+{
+  "mode": "agent",
+  "model": "gemini-3.1-flash-lite",
+  "goal": "Опиши категорію Spoofing та вкажи, яку властивість безпеки вона порушує.",
+  "steps": 3,
+  "llm_calls": 3,
+  "tool_calls": 2,
+  "stop_reason": "finish",
+  "final_answer": "Категорія Spoofing (підробка) означає видавання себе за іншого користувача або систему, що порушує властивість безпеки автентифікації (Authentication).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_stride_category",
+      "arguments": {
+        "category": "Spoofing"
+      },
+      "decision_summary": "I need to get the description of the Spoofing category to start fulfilling the request.",
+      "observation": "spoofing: Видавання себе за іншого користувача або систему.",
+      "seconds": 1.42
+    },
+    {
+      "step": 2,
+      "action": "get_violated_property",
+      "arguments": {
+        "category": "Spoofing"
+      },
+      "decision_summary": "I am retrieving the security property violated by the Spoofing category to complete the goal.",
+      "observation": "spoofing: Автентифікація (Authentication)",
+      "seconds": 1.22
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Категорія Spoofing (підробка) означає видавання себе за іншого користувача або систему, що порушує властивість безпеки автентифікації (Authentication)."
+      },
+      "decision_summary": "Вся необхідна інформація для відповіді на запит зібрана, тому можна завершити процес.",
+      "observation": null,
+      "seconds": 2.15
+    }
+  ],
+  "seconds": 4.79
+}

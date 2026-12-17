@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "stop_reason": "finish",
+  "error": null,
+  "answer": "Вибачте, але категорія \"Phishing\" не входить до класичної моделі загроз STRIDE.\n\nМодель STRIDE складається з наступних категорій:\n*   **S**poofing (Підробка)\n*   **T**ampering (Маніпуляція даними)\n*   **R**epudiation (Відмова від авторства)\n*   **I**nformation Disclosure (Розголошення інформації)\n*   **D**enial of Service (Відмова в обслуговуванні)\n*   **E**levation of Privilege (Підвищення привілеїв)\n\nЯкщо вас цікавить опис будь-якої з цих категорій, будь ласка, запитуйте!",
+  "llm_calls": 1,
+  "tool_calls": 0,
+  "trajectory": [],
+  "events": [
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "text": "Вибачте, але категорія \"Phishing\" не входить до класичної моделі загроз STRIDE.\n\nМодель STRIDE складається з наступних категорій:\n*   **S**poofing (Підробка)\n*   **T**ampering (Маніпуляція даними)\n*   **R**epudiation (Відмова від авторства)\n*   **I**nformation Disclosure (Розголошення інформації)\n*   **D**enial of Service (Відмова в обслуговуванні)\n*   **E**levation of Privilege (Підвищення привілеїв)\n\nЯкщо вас цікавить опис будь-якої з цих категорій, будь ласка, запитуйте!"
+        }
+      ]
+    }
+  ],
+  "time_s": 1.385,
+  "stdout": "ADK_RESULT:{\"status\": \"ok\", \"stop_reason\": \"finish\", \"error\": null, \"answer\": \"Вибачте, але категорія \\\"Phishing\\\" не входить до класичної моделі загроз STRIDE.\\n\\nМодель STRIDE складається з наступних категорій:\\n*   **S**poofing (Підробка)\\n*   **T**ampering (Маніпуляція даними)\\n*   **R**epudiation (Відмова від авторства)\\n*   **I**nformation Disclosure (Розголошення інформації)\\n*   **D**enial of Service (Відмова в обслуговуванні)\\n*   **E**levation of Privilege (Підвищення привілеїв)\\n\\nЯкщо вас цікавить опис будь-якої з цих категорій, будь ласка, запитуйте!\", \"llm_calls\": 1, \"tool_calls\": 0, \"trajectory\": [], \"events\": [{\"author\": \"root_agent\", \"parts\": [{\"text\": \"Вибачте, але категорія \\\"Phishing\\\" не входить до класичної моделі загроз STRIDE.\\n\\nМодель STRIDE складається з наступних категорій:\\n*   **S**poofing (Підробка)\\n*   **T**ampering (Маніпуляція даними)\\n*   **R**epudiation (Відмова від авторства)\\n*   **I**nformation Disclosure (Розголошення інформації)\\n*   **D**enial of Service (Відмова в обслуговуванні)\\n*   **E**levation of Privilege (Підвищення привілеїв)\\n\\nЯкщо вас цікавить опис будь-якої з цих категорій, будь ласка, запитуйте!\"}]}], \"time_s\": 1.385}\n",
+  "stderr": "Deprecated. Please migrate to the async method.\n",
+  "exit_code": 0,
+  "wall_time_s": 2.059,
+  "type": "D",
+  "system": "adk",
+  "repeat": 1,
+  "model": "gemini-3.1-flash-lite",
+  "question": "Опиши категорію Phishing у моделі STRIDE."
+}

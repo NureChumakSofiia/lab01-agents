@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "stop_reason": "finish",
+  "error": null,
+  "answer": "Категорія **Spoofing** (підробка) — це видавання себе за іншого користувача або систему.\n\nЦя загроза порушує властивість безпеки **Автентифікація (Authentication)**.",
+  "llm_calls": 2,
+  "tool_calls": 2,
+  "trajectory": [
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Spoofing"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Spoofing"
+      }
+    }
+  ],
+  "events": [
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "spoofing: Видавання себе за іншого користувача або систему."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "spoofing: Автентифікація (Authentication)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "text": "Категорія **Spoofing** (підробка) — це видавання себе за іншого користувача або систему.\n\nЦя загроза порушує властивість безпеки **Автентифікація (Authentication)**."
+        }
+      ]
+    }
+  ],
+  "time_s": 14.693,
+  "stdout": "ADK_RESULT:{\"status\": \"ok\", \"stop_reason\": \"finish\", \"error\": null, \"answer\": \"Категорія **Spoofing** (підробка) — це видавання себе за іншого користувача або систему.\\n\\nЦя загроза порушує властивість безпеки **Автентифікація (Authentication)**.\", \"llm_calls\": 2, \"tool_calls\": 2, \"trajectory\": [{\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}], \"events\": [{\"author\": \"root_agent\", \"parts\": [{\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"spoofing: Видавання себе за іншого користувача або систему.\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"spoofing: Автентифікація (Authentication)\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"text\": \"Категорія **Spoofing** (підробка) — це видавання себе за іншого користувача або систему.\\n\\nЦя загроза порушує властивість безпеки **Автентифікація (Authentication)**.\"}]}], \"time_s\": 14.693}\n",
+  "stderr": "Deprecated. Please migrate to the async method.\n",
+  "exit_code": 0,
+  "wall_time_s": 15.623,
+  "type": "A",
+  "system": "adk",
+  "repeat": 3,
+  "model": "gemini-3.1-flash-lite",
+  "question": "Опиши категорію Spoofing та вкажи, яку властивість безпеки вона порушує."
+}

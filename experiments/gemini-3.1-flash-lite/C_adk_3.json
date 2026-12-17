@@ -1,0 +1,172 @@
+{
+  "status": "ok",
+  "stop_reason": "finish",
+  "error": null,
+  "answer": "Ось порівняння трьох категорій загроз із моделі STRIDE:\n\n| Категорія | Опис | Порушена властивість безпеки |\n| :--- | :--- | :--- |\n| **Spoofing** | Видавання себе за іншого користувача або систему. | Автентифікація (Authentication) |\n| **Tampering** | Несанкціонована модифікація даних або програмного коду. | Цілісність (Integrity) |\n| **Elevation of Privilege** | Отримання прав або можливостей, на які користувач не має дозволу. | Авторизація (Authorization) |\n\n**Коротке пояснення відмінностей:**\n*   **Spoofing** фокусується на тому, *хто* отримує доступ (підміна особи).\n*   **Tampering** фокусується на тому, *що* відбувається з даними (їх зміна).\n*   **Elevation of Privilege** фокусується на тому, *що саме дозволено* робити користувачеві (перевищення повноважень).",
+  "llm_calls": 2,
+  "tool_calls": 6,
+  "trajectory": [
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Spoofing"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Spoofing"
+      }
+    },
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Tampering"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Tampering"
+      }
+    },
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Elevation of Privilege"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Elevation of Privilege"
+      }
+    }
+  ],
+  "events": [
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Tampering"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Tampering"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Elevation of Privilege"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Elevation of Privilege"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "spoofing: Видавання себе за іншого користувача або систему."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "spoofing: Автентифікація (Authentication)"
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "tampering: Несанкціонована модифікація даних або програмного коду."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "tampering: Цілісність (Integrity)"
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "elevation of privilege: Отримання прав або можливостей, на які користувач не має дозволу."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "elevation of privilege: Авторизація (Authorization)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "text": "Ось порівняння трьох категорій загроз із моделі STRIDE:\n\n| Категорія | Опис | Порушена властивість безпеки |\n| :--- | :--- | :--- |\n| **Spoofing** | Видавання себе за іншого користувача або систему. | Автентифікація (Authentication) |\n| **Tampering** | Несанкціонована модифікація даних або програмного коду. | Цілісність (Integrity) |\n| **Elevation of Privilege** | Отримання прав або можливостей, на які користувач не має дозволу. | Авторизація (Authorization) |\n\n**Коротке пояснення відмінностей:**\n*   **Spoofing** фокусується на тому, *хто* отримує доступ (підміна особи).\n*   **Tampering** фокусується на тому, *що* відбувається з даними (їх зміна).\n*   **Elevation of Privilege** фокусується на тому, *що саме дозволено* робити користувачеві (перевищення повноважень)."
+        }
+      ]
+    }
+  ],
+  "time_s": 5.905,
+  "stdout": "ADK_RESULT:{\"status\": \"ok\", \"stop_reason\": \"finish\", \"error\": null, \"answer\": \"Ось порівняння трьох категорій загроз із моделі STRIDE:\\n\\n| Категорія | Опис | Порушена властивість безпеки |\\n| :--- | :--- | :--- |\\n| **Spoofing** | Видавання себе за іншого користувача або систему. | Автентифікація (Authentication) |\\n| **Tampering** | Несанкціонована модифікація даних або програмного коду. | Цілісність (Integrity) |\\n| **Elevation of Privilege** | Отримання прав або можливостей, на які користувач не має дозволу. | Авторизація (Authorization) |\\n\\n**Коротке пояснення відмінностей:**\\n*   **Spoofing** фокусується на тому, *хто* отримує доступ (підміна особи).\\n*   **Tampering** фокусується на тому, *що* відбувається з даними (їх зміна).\\n*   **Elevation of Privilege** фокусується на тому, *що саме дозволено* робити користувачеві (перевищення повноважень).\", \"llm_calls\": 2, \"tool_calls\": 6, \"trajectory\": [{\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}, {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Tampering\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Tampering\"}}, {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Elevation of Privilege\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Elevation of Privilege\"}}], \"events\": [{\"author\": \"root_agent\", \"parts\": [{\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}}, {\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Tampering\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Tampering\"}}}, {\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Elevation of Privilege\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Elevation of Privilege\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"spoofing: Видавання себе за іншого користувача або систему.\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"spoofing: Автентифікація (Authentication)\"}}}, {\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"tampering: Несанкціонована модифікація даних або програмного коду.\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"tampering: Цілісність (Integrity)\"}}}, {\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"elevation of privilege: Отримання прав або можливостей, на які користувач не має дозволу.\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"elevation of privilege: Авторизація (Authorization)\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"text\": \"Ось порівняння трьох категорій загроз із моделі STRIDE:\\n\\n| Категорія | Опис | Порушена властивість безпеки |\\n| :--- | :--- | :--- |\\n| **Spoofing** | Видавання себе за іншого користувача або систему. | Автентифікація (Authentication) |\\n| **Tampering** | Несанкціонована модифікація даних або програмного коду. | Цілісність (Integrity) |\\n| **Elevation of Privilege** | Отримання прав або можливостей, на які користувач не має дозволу. | Авторизація (Authorization) |\\n\\n**Коротке пояснення відмінностей:**\\n*   **Spoofing** фокусується на тому, *хто* отримує доступ (підміна особи).\\n*   **Tampering** фокусується на тому, *що* відбувається з даними (їх зміна).\\n*   **Elevation of Privilege** фокусується на тому, *що саме дозволено* робити користувачеві (перевищення повноважень).\"}]}], \"time_s\": 5.905}\n",
+  "stderr": "Deprecated. Please migrate to the async method.\n",
+  "exit_code": 0,
+  "wall_time_s": 6.602,
+  "type": "C",
+  "system": "adk",
+  "repeat": 3,
+  "model": "gemini-3.1-flash-lite",
+  "question": "Порівняй Spoofing, Tampering і Elevation of Privilege."
+}

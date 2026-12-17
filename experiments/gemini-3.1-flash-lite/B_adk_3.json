@@ -1,0 +1,128 @@
+{
+  "status": "ok",
+  "stop_reason": "finish",
+  "error": null,
+  "answer": "Ось порівняння двох категорій загроз моделі STRIDE:\n\n### Spoofing (Підміна)\n*   **Визначення:** Це видавання себе за іншого користувача або систему.\n*   **Порушена властивість безпеки:** Автентифікація (Authentication).\n\n### Tampering (Маніпуляція)\n*   **Визначення:** Це несанкціонована модифікація даних або програмного коду.\n*   **Порушена властивість безпеки:** Цілісність (Integrity).\n\n**Ключова відмінність:**\n*   **Spoofing** фокусується на ідентичності (хто виконує дію).\n*   **Tampering** фокусується на стані об'єкта (чи був змінений контент або код).",
+  "llm_calls": 2,
+  "tool_calls": 4,
+  "trajectory": [
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Spoofing"
+      }
+    },
+    {
+      "name": "lookup_stride_category",
+      "args": {
+        "category": "Tampering"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Spoofing"
+      }
+    },
+    {
+      "name": "get_violated_property",
+      "args": {
+        "category": "Tampering"
+      }
+    }
+  ],
+  "events": [
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "lookup_stride_category",
+            "args": {
+              "category": "Tampering"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Spoofing"
+            }
+          }
+        },
+        {
+          "function_call": {
+            "name": "get_violated_property",
+            "args": {
+              "category": "Tampering"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "spoofing: Видавання себе за іншого користувача або систему."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "lookup_stride_category",
+            "result": {
+              "result": "tampering: Несанкціонована модифікація даних або програмного коду."
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "spoofing: Автентифікація (Authentication)"
+            }
+          }
+        },
+        {
+          "function_response": {
+            "name": "get_violated_property",
+            "result": {
+              "result": "tampering: Цілісність (Integrity)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "author": "root_agent",
+      "parts": [
+        {
+          "text": "Ось порівняння двох категорій загроз моделі STRIDE:\n\n### Spoofing (Підміна)\n*   **Визначення:** Це видавання себе за іншого користувача або систему.\n*   **Порушена властивість безпеки:** Автентифікація (Authentication).\n\n### Tampering (Маніпуляція)\n*   **Визначення:** Це несанкціонована модифікація даних або програмного коду.\n*   **Порушена властивість безпеки:** Цілісність (Integrity).\n\n**Ключова відмінність:**\n*   **Spoofing** фокусується на ідентичності (хто виконує дію).\n*   **Tampering** фокусується на стані об'єкта (чи був змінений контент або код)."
+        }
+      ]
+    }
+  ],
+  "time_s": 4.605,
+  "stdout": "ADK_RESULT:{\"status\": \"ok\", \"stop_reason\": \"finish\", \"error\": null, \"answer\": \"Ось порівняння двох категорій загроз моделі STRIDE:\\n\\n### Spoofing (Підміна)\\n*   **Визначення:** Це видавання себе за іншого користувача або систему.\\n*   **Порушена властивість безпеки:** Автентифікація (Authentication).\\n\\n### Tampering (Маніпуляція)\\n*   **Визначення:** Це несанкціонована модифікація даних або програмного коду.\\n*   **Порушена властивість безпеки:** Цілісність (Integrity).\\n\\n**Ключова відмінність:**\\n*   **Spoofing** фокусується на ідентичності (хто виконує дію).\\n*   **Tampering** фокусується на стані об'єкта (чи був змінений контент або код).\", \"llm_calls\": 2, \"tool_calls\": 4, \"trajectory\": [{\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}, {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Tampering\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}, {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Tampering\"}}], \"events\": [{\"author\": \"root_agent\", \"parts\": [{\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Spoofing\"}}}, {\"function_call\": {\"name\": \"lookup_stride_category\", \"args\": {\"category\": \"Tampering\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Spoofing\"}}}, {\"function_call\": {\"name\": \"get_violated_property\", \"args\": {\"category\": \"Tampering\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"spoofing: Видавання себе за іншого користувача або систему.\"}}}, {\"function_response\": {\"name\": \"lookup_stride_category\", \"result\": {\"result\": \"tampering: Несанкціонована модифікація даних або програмного коду.\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"spoofing: Автентифікація (Authentication)\"}}}, {\"function_response\": {\"name\": \"get_violated_property\", \"result\": {\"result\": \"tampering: Цілісність (Integrity)\"}}}]}, {\"author\": \"root_agent\", \"parts\": [{\"text\": \"Ось порівняння двох категорій загроз моделі STRIDE:\\n\\n### Spoofing (Підміна)\\n*   **Визначення:** Це видавання себе за іншого користувача або систему.\\n*   **Порушена властивість безпеки:** Автентифікація (Authentication).\\n\\n### Tampering (Маніпуляція)\\n*   **Визначення:** Це несанкціонована модифікація даних або програмного коду.\\n*   **Порушена властивість безпеки:** Цілісність (Integrity).\\n\\n**Ключова відмінність:**\\n*   **Spoofing** фокусується на ідентичності (хто виконує дію).\\n*   **Tampering** фокусується на стані об'єкта (чи був змінений контент або код).\"}]}], \"time_s\": 4.605}\n",
+  "stderr": "Deprecated. Please migrate to the async method.\n",
+  "exit_code": 0,
+  "wall_time_s": 5.325,
+  "type": "B",
+  "system": "adk",
+  "repeat": 3,
+  "model": "gemini-3.1-flash-lite",
+  "question": "Порівняй Spoofing і Tampering."
+}

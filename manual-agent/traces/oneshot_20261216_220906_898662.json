@@ -1,0 +1,12 @@
+{
+  "mode": "oneshot",
+  "model": "gemini-3.8-flash",
+  "goal": "Порівняй Spoofing і Tampering",
+  "steps": 0,
+  "llm_calls": 1,
+  "tool_calls": 0,
+  "stop_reason": "api_error",
+  "final_answer": "Помилка Gemini API (503).",
+  "trace": [],
+  "seconds": 47.41
+}
